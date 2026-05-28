@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana – Princesse de Galles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Dancing+Script:wght@600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="diana.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     HEADER
+══════════════════════════════ -->
+<header>
+  <a class="logo" href="#">
+    <span class="logo-crown">♛</span>
+    <span class="logo-name">DIANA</span>
+    <span class="logo-sub">Princesse de Galles</span>
+  </a>
+
+  <nav>
+    <a href="#" class="active">Accueil</a>
+    <a href="#">À propos de Diana</a>
+    <a href="#">Mes engagements</a>
+    <a href="#">Nos projets</a>
+    <a href="#">Actualités</a>
+    <a href="#">Boutique</a>
+  </nav>
+
+  <div class="header-right">
+    <button class="btn-don">
+      FAIRE UN DON
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+      </svg>
+    </button>
+    <span class="lang">FR ▾</span>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════
+     HERO
+     IMAGE : photo de Diana (portrait, cadrage buste/visage, fond flou extérieur)
+     Taille recommandée : 1400×500px minimum, format paysage
+     → Remplacez "hero-portrait.jpg" par votre fichier
+══════════════════════════════ -->
+<section class="hero">
+
+  <!-- Overlay sombre sur la gauche (ne pas supprimer) -->
+  <div class="hero-overlay"></div>
+
+  <!-- ▼▼▼ IMAGE HERO : portrait de Diana ▼▼▼ -->
+  <div class="hero-portrait">
+    <img src="pic_diana.png" alt="Diana, Princesse de Galles">
+  </div>
+  <!-- ▲▲▲ FIN IMAGE HERO ▲▲▲ -->
+
+  <div class="hero-content">
+    <span class="hero-quote-mark">"</span>
+    <h1 class="hero-title">
+      Mon objectif dans la vie<br>est d'être une force de bien.
+    </h1>
+    <span class="hero-signature">Diana</span>
+    <p class="hero-desc">
+      Bienvenue sur mon site officiel. Découvrez les causes qui me tiennent à cœur, les projets que je soutiens à travers le monde et les actions que nous menons ensemble pour construire un avenir plus compatissant et plus juste.
+    </p>
+    <a href="#" class="btn-hero">
+      DÉCOUVRIR MES ENGAGEMENTS
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </a>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════
+     SECTION ENGAGEMENTS
+══════════════════════════════ -->
+<section class="engagements">
+  <p class="section-eyebrow">Mes engagements</p>
+  <div class="section-header-row">
+    <h2 class="section-title">Agir pour un monde meilleur</h2>
+    <a href="#" class="voir-plus">VOIR TOUS LES PROJETS ›</a>
+  </div>
+  <div class="section-heart">♡</div>
+
+  <div class="cards-grid">
+
+    <!-- ─────────────────────────
+         CARTE 1 — Santé & VIH/SIDA
+         IMAGE : enfant ou personne malade, tons sombres/bleutés
+         Taille recommandée : 400×200px, format paysage
+         → Remplacez "card-sante.jpg"
+    ───────────────────────────── -->
+    <div class="card">
+      <div class="card-img">
+        <img src="card-sante.jpg" alt="Santé & VIH / SIDA">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">Santé &amp; VIH / SIDA</p>
+        <p class="card-desc">Lutter contre la stigmatisation et soutenir la recherche, la prévention et les soins.</p>
+        <a href="#" class="card-link">EN SAVOIR PLUS ›</a>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────
+         CARTE 2 — Enfants & Jeunesse
+         IMAGE : enfant avec peluche ou jouet, tons chauds/verts
+         → Remplacez "card-enfants.jpg"
+    ───────────────────────────── -->
+    <div class="card">
+      <div class="card-img">
+        <img src="card-enfants.jpg" alt="Enfants & Jeunesse">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/>
+            <path d="M3 21v-2a7 7 0 0 1 7-7h4a7 7 0 0 1 7 7v2"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">Enfants &amp; Jeunesse</p>
+        <p class="card-desc">Offrir à chaque enfant un avenir rempli d'espoir et d'opportunités.</p>
+        <a href="#" class="card-link">EN SAVOIR PLUS ›</a>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────
+         CARTE 3 — Inclusion & Handicap
+         IMAGE : Diana entourée d'enfants/personnes diverses, tons dorés
+         → Remplacez "card-inclusion.jpg"
+    ───────────────────────────── -->
+    <div class="card">
+      <div class="card-img">
+        <img src="card-inclusion.jpg" alt="Inclusion & Handicap">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <path d="M11 17a4 4 0 1 0 8 0 4 4 0 0 0-8 0"/>
+            <path d="M6.34 18.66A8 8 0 1 1 18.66 6.34"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">Inclusion &amp; Handicap</p>
+        <p class="card-desc">Promouvoir une société inclusive et soutenir les personnes en situation de handicap.</p>
+        <a href="#" class="card-link">EN SAVOIR PLUS ›</a>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────
+         CARTE 4 — Soins Palliatifs
+         IMAGE : geste de soin/main tendue, tons bleus/sereins
+         → Remplacez "card-soins.jpg"
+    ───────────────────────────── -->
+    <div class="card">
+      <div class="card-img">
+        <img src="card-soins.jpg" alt="Soins Palliatifs">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">Soins Palliatifs</p>
+        <p class="card-desc">Offrir dignité et compassion à la fin de vie et soutenir les familles.</p>
+        <a href="#" class="card-link">EN SAVOIR PLUS ›</a>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────
+         CARTE 5 — Environnement
+         IMAGE : paysage naturel (lac, montagne, forêt), tons verts/bleus
+         → Remplacez "card-environnement.jpg"
+    ───────────────────────────── -->
+    <div class="card">
+      <div class="card-img">
+        <img src="card-environnement.jpg" alt="Environnement">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">Environnement</p>
+        <p class="card-desc">Protéger notre planète pour les générations futures.</p>
+        <a href="#" class="card-link">EN SAVOIR PLUS ›</a>
+      </div>
+    </div>
+
+  </div><!-- /cards-grid -->
+</section>
+
+
+<!-- ══════════════════════════════
+     SECTION BAS (citation + newsletter + réseaux)
+══════════════════════════════ -->
+<div class="bottom-section">
+
+  <div class="bottom-quote">
+    <span class="bottom-quote-mark">"</span>
+    <p class="bottom-quote-text">Soyez une lumière pour les autres. Ensemble, nous pouvons faire la différence.</p>
+    <p class="bottom-quote-author">Diana, Princesse de Galles</p>
+  </div>
+
+  <div class="bottom-newsletter">
+    <p class="bottom-newsletter-eyebrow">Restons en contact</p>
+    <p>Inscrivez-vous à ma newsletter pour suivre mes actualités et mes projets.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Votre adresse e-mail">
+      <button>S'INSCRIRE</button>
+    </div>
+  </div>
+
+  <div class="bottom-social">
+    <p class="bottom-social-eyebrow">Suivez-moi</p>
+    <div class="social-icons">
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+          <rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        </svg>
+      </div>
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+      </div>
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round">
+          <path d="M4 4l16 16M20 4L4 20"/>
+        </svg>
+      </div>
+      <div class="social-icon yt">
+        <svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+          <polygon fill="white" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rose décorative SVG -->
+  <div class="bottom-rose">
+    <svg width="140" height="140" viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg" opacity="0.5">
+      <path d="M65 125 Q60 95 55 70 Q50 50 58 35" stroke="#7a9e6a" stroke-width="2" fill="none"/>
+      <ellipse cx="50" cy="80" rx="18" ry="8" fill="#8ab87a" transform="rotate(-30 50 80)"/>
+      <ellipse cx="60" cy="60" rx="14" ry="6" fill="#7aaa6a" transform="rotate(20 60 60)"/>
+      <ellipse cx="65" cy="40" rx="22" ry="16" fill="#e8c8a8" opacity="0.85"/>
+      <ellipse cx="82" cy="48" rx="18" ry="12" fill="#ddb898" opacity="0.85" transform="rotate(45 82 48)"/>
+      <ellipse cx="78" cy="26" rx="16" ry="11" fill="#e8c4a0" opacity="0.85" transform="rotate(-20 78 26)"/>
+      <ellipse cx="52" cy="28" rx="15" ry="10" fill="#eacca8" opacity="0.85" transform="rotate(15 52 28)"/>
+      <ellipse cx="46" cy="48" rx="16" ry="10" fill="#e0bca0" opacity="0.85" transform="rotate(-40 46 48)"/>
+      <ellipse cx="65" cy="38" rx="15" ry="11" fill="#d4a888" opacity="0.9"/>
+      <ellipse cx="72" cy="32" rx="12" ry="8" fill="#c89878" opacity="0.9" transform="rotate(30 72 32)"/>
+      <ellipse cx="58" cy="32" rx="12" ry="8" fill="#d09880" opacity="0.9" transform="rotate(-25 58 32)"/>
+      <ellipse cx="65" cy="35" rx="9" ry="7" fill="#bc8868" opacity="0.95"/>
+      <ellipse cx="65" cy="34" rx="6" ry="5" fill="#a87858"/>
+    </svg>
+  </div>
+
+</div><!-- /bottom-section -->
+
+
+<!-- ══════════════════════════════
+     FOOTER
+══════════════════════════════ -->
+<footer>
+  <div class="footer-logo">
+    <span class="footer-logo-crown">♛</span>
+  </div>
+  <div class="footer-links">
+    <a href="#">Qui suis-je</a>
+    <a href="#">Fondation</a>
+    <a href="#">Presse</a>
+    <a href="#">Carrières</a>
+    <a href="#">Contact</a>
+  </div>
+  <div class="footer-legal">
+    <a href="#">Mentions légales</a>
+    <a href="#">Politique de confidentialité</a>
+    <span class="footer-copy">© Diana, Princesse de Galles</span>
+  </div>
+</footer>
+
+</body>
+</html>

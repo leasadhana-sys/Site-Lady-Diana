@@ -1,0 +1,245 @@
+/* ══════════════════════════════════════════════════════════════
+   DIANA — Princesse de Galles  |  diana.css
+   ══════════════════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold:       #b5922a;
+  --gold-light: #c9a84c;
+  --dark-green: #2b3628;
+  --cream:      #f5f0e8;
+  --cream-dark: #ede6d6;
+  --text-dark:  #1a1a1a;
+  --text-mid:   #3a3a3a;
+  --text-light: #6b6b6b;
+  --white:      #ffffff;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* ── HEADER ── */
+header {
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 72px;
+  border-bottom: 1px solid rgba(181,146,42,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo { display:flex; flex-direction:column; align-items:center; text-decoration:none; }
+.logo-crown { font-size:18px; line-height:1; color:var(--gold); }
+.logo-name  { font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:600; letter-spacing:0.18em; color:var(--text-dark); line-height:1; }
+.logo-sub   { font-size:9px; font-weight:400; letter-spacing:0.22em; color:var(--text-mid); text-transform:uppercase; margin-top:2px; }
+
+nav { display:flex; align-items:center; gap:36px; }
+nav a { font-size:12px; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-dark); text-decoration:none; position:relative; padding-bottom:3px; }
+nav a.active::after { content:''; position:absolute; bottom:-2px; left:0; width:100%; height:2px; background:var(--gold); }
+nav a:hover { color:var(--gold); }
+
+.header-right { display:flex; align-items:center; gap:20px; }
+
+.btn-don {
+  background:var(--gold); color:var(--white);
+  font-family:'Jost',sans-serif; font-size:11px; font-weight:600;
+  letter-spacing:0.14em; text-transform:uppercase;
+  border:none; padding:12px 22px; cursor:pointer;
+  display:flex; align-items:center; gap:8px; border-radius:2px;
+  transition:background .2s;
+}
+.btn-don:hover { background:var(--gold-light); }
+.lang { font-size:12px; font-weight:500; color:var(--text-dark); cursor:pointer; }
+
+/* ── HERO ──
+   IMAGE : hero-portrait.jpg
+   Photo de Diana, portrait buste/visage, fond extérieur flou
+   Taille recommandée : 1400 × 500 px minimum
+   Fichier à placer dans le même dossier que diana.html
+*/
+.hero {
+  position:relative; height:420px; overflow:hidden;
+  background:var(--dark-green);
+}
+
+.hero-overlay {
+  position:absolute; inset:0;
+  background: linear-gradient(
+    to right,
+    rgba(43,54,40,0.92) 0%,
+    rgba(43,54,40,0.70) 38%,
+    rgba(43,54,40,0.25) 62%,
+    transparent 80%
+  );
+  z-index:1;
+}
+
+.hero-portrait {
+  position:absolute; right:0; top:0;
+  width:68%; height:100%; z-index:0;
+
+}
+.hero-portrait img {
+  width:100%; height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.hero-content {
+  position:relative; z-index:2;
+  max-width:520px; padding:52px 64px;
+  color:var(--white);
+}
+
+.hero-quote-mark  { font-family:'Cormorant Garamond',serif; font-size:64px; color:var(--gold); line-height:0.5; margin-bottom:12px; display:block; }
+.hero-title       { font-family:'Cormorant Garamond',serif; font-size:42px; font-weight:400; line-height:1.15; color:var(--white); margin-bottom:12px; }
+.hero-signature   { font-family:'Dancing Script',cursive; font-size:36px; color:var(--gold-light); margin-bottom:20px; display:block; }
+.hero-desc        { font-size:13px; font-weight:300; line-height:1.75; color:rgba(255,255,255,0.85); max-width:380px; margin-bottom:32px; }
+
+.btn-hero {
+  display:inline-flex; align-items:center; gap:10px;
+  background:var(--gold); color:var(--white);
+  font-family:'Jost',sans-serif; font-size:11px; font-weight:600;
+  letter-spacing:0.14em; text-transform:uppercase;
+  padding:14px 28px; text-decoration:none; border-radius:2px;
+  transition:background .2s;
+}
+.btn-hero:hover { background:var(--gold-light); }
+
+/* ── ENGAGEMENTS ── */
+.engagements { background:var(--cream); padding:64px 48px 56px; }
+
+.section-eyebrow { text-align:center; font-size:11px; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+
+.section-header-row { position:relative; display:flex; justify-content:center; align-items:flex-end; margin-bottom:8px; }
+
+.section-title { font-family:'Cormorant Garamond',serif; font-size:40px; font-weight:400; color:var(--text-dark); }
+
+.voir-plus { position:absolute; right:0; bottom:6px; font-size:11px; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-dark); text-decoration:none; }
+.voir-plus:hover { color:var(--gold); }
+
+.section-heart { text-align:center; color:var(--gold); font-size:16px; margin-bottom:36px; }
+
+/* ── CARTES ──
+   IMAGE CARTES : card-sante.jpg  card-enfants.jpg  card-inclusion.jpg  card-soins.jpg  card-environnement.jpg
+   Taille recommandée : 400 × 200 px minimum, format paysage
+   Fichiers à placer dans le même dossier que diana.html
+*/
+.cards-grid {
+  display:grid;
+  grid-template-columns:repeat(5, 1fr);
+  gap:16px;
+}
+
+.card {
+  background:var(--white); border-radius:2px;
+  overflow:visible; /* l'icône déborde en bas de l'image */
+  display:flex; flex-direction:column;
+  box-shadow:0 1px 6px rgba(0,0,0,0.06);
+}
+
+.card-img {
+  position:relative; height:160px;
+  overflow:hidden; border-radius:2px 2px 0 0;
+  background:var(--cream-dark);
+}
+.card-img img {
+  width:100%; height:100%;
+  object-fit:cover; object-position:center;
+  display:block;
+}
+
+/* Icône circulaire à cheval image / corps */
+.card-icon {
+  position:absolute; bottom:-19px; left:50%; transform:translateX(-50%);
+  width:38px; height:38px; border-radius:50%;
+  background:rgba(245,240,232,0.96);
+  border:1px solid rgba(181,146,42,0.22);
+  display:flex; align-items:center; justify-content:center; z-index:2;
+}
+.card-icon svg { width:18px; height:18px; stroke:var(--gold); fill:none; stroke-width:1.5; }
+
+.card-body { padding:32px 16px 20px; flex:1; display:flex; flex-direction:column; align-items:center; text-align:center; }
+
+.card-title { font-size:11px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--text-dark); margin-bottom:10px; }
+.card-desc  { font-family:'Cormorant Garamond',serif; font-size:14.5px; line-height:1.6; color:var(--text-mid); margin-bottom:18px; flex:1; }
+
+.card-link {
+  font-size:10px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase;
+  color:var(--text-dark); text-decoration:none;
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  padding-top:14px; border-top:1px solid rgba(181,146,42,0.2);
+  width:100%; transition:color .2s;
+}
+.card-link:hover { color:var(--gold); }
+
+/* ── BOTTOM SECTION ── */
+.bottom-section {
+  background:var(--cream-dark);
+  display:grid; grid-template-columns:1fr 1fr 1fr auto;
+  gap:48px; padding:52px 48px 40px; align-items:start;
+}
+
+.bottom-quote-mark   { font-family:'Cormorant Garamond',serif; font-size:56px; color:var(--gold); line-height:0.6; display:block; margin-bottom:10px; }
+.bottom-quote-text   { font-family:'Cormorant Garamond',serif; font-size:19px; font-style:italic; line-height:1.55; color:var(--text-dark); margin-bottom:14px; }
+.bottom-quote-author { font-size:11px; letter-spacing:0.05em; color:var(--text-light); }
+
+.bottom-newsletter-eyebrow { font-size:10px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+.bottom-newsletter p { font-size:13px; line-height:1.65; color:var(--text-mid); margin-bottom:16px; }
+
+.newsletter-form { display:flex; }
+.newsletter-form input {
+  flex:1; padding:11px 14px;
+  border:1px solid rgba(181,146,42,0.3); border-right:none;
+  background:var(--white); font-family:'Jost',sans-serif; font-size:12px;
+  color:var(--text-dark); outline:none; border-radius:2px 0 0 2px;
+}
+.newsletter-form input::placeholder { color:#bbb; }
+.newsletter-form button {
+  background:var(--gold); color:var(--white); border:none;
+  padding:11px 18px; font-family:'Jost',sans-serif; font-size:10px;
+  font-weight:600; letter-spacing:0.14em; text-transform:uppercase;
+  cursor:pointer; border-radius:0 2px 2px 0; transition:background .2s;
+}
+.newsletter-form button:hover { background:var(--gold-light); }
+
+.bottom-social-eyebrow { font-size:10px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+
+.social-icons { display:flex; gap:12px; align-items:center; }
+.social-icon {
+  width:38px; height:38px; border-radius:50%;
+  background:var(--white); border:1px solid rgba(181,146,42,0.15);
+  display:flex; align-items:center; justify-content:center;
+  cursor:pointer; transition:background .2s;
+}
+.social-icon svg { width:16px; height:16px; stroke:var(--text-dark); fill:none; stroke-width:1.5; }
+.social-icon.yt svg { stroke:none; }
+.social-icon:hover { background:var(--gold); }
+.social-icon:hover svg { stroke:var(--white); }
+
+.bottom-rose { display:flex; align-items:flex-end; justify-content:flex-end; }
+
+/* ── FOOTER ── */
+footer {
+  background:var(--cream-dark);
+  border-top:1px solid rgba(181,146,42,0.2);
+  padding:18px 48px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.footer-logo-crown { font-size:22px; color:var(--gold); }
+.footer-links { display:flex; gap:28px; }
+.footer-links a { font-size:10px; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-mid); text-decoration:none; transition:color .2s; }
+.footer-links a:hover { color:var(--gold); }
+.footer-legal { display:flex; gap:24px; align-items:center; }
+.footer-legal a { font-size:10px; color:var(--text-light); text-decoration:none; }
+.footer-legal a:hover { color:var(--gold); }
+.footer-copy { font-size:10px; color:var(--text-light); }
